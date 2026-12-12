@@ -6,7 +6,7 @@ public:
             nums[i] = abs(nums[i]);      //absoulute laga diya  baaki to positive least and most kar sakte hai 
         }
         sort(nums.begin(), nums.end());
-        long long ans = 1LL * nums[n - 1] * nums[n - 2] * 100000;
+        long long ans =  1LL * nums[n - 1] * nums[n - 2] * 100000;
         return ans;
     }
 };
