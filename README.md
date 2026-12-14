@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0058-length-of-last-word) |
+| [0072-edit-distance](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0213-house-robber-ii) |
