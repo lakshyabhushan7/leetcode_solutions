@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0072-edit-distance) |
+| [0139-word-break](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0139-word-break](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0160-intersection-of-two-linked-lists) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0135-candy](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0213-house-robber-ii) |
 | [0435-non-overlapping-intervals](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
@@ -298,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0338-counting-bits) |
@@ -474,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Geometry
@@ -500,4 +505,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0005-longest-palindromic-substring) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
