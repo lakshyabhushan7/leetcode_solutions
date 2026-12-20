@@ -1,19 +1,21 @@
 class Solution {
 public:
-    long long subArrayRanges(vector<int>& arr) {
-        long long ans = 0;
-        int n = arr.size();
-        
-        for (int i = 0; i < n; i++) {
-            long long largest = arr[i];
-            long long smallest = arr[i]; 
-            
-            for (int j = i + 1; j < n; j++) {
-                largest = max(largest, (long long)arr[j]);
-                smallest = min(smallest, (long long)arr[j]);
-                ans += largest - smallest;
+    long long subArrayRanges(vector<int>& nums) {
+        long long sum = 0;
+        int n = nums.size();
+        int i = 0;
+        while (i < n) {
+            long long largest = LLONG_MIN;
+            long long smallest = LLONG_MAX;
+            int j = i;
+            while (j < n) {
+                largest = max(largest, (long long)nums[j]);
+                smallest = min(smallest, (long long)nums[j]);
+                sum += largest - smallest;
+                j++;
             }
+            i++;
         }
-        return ans;
+        return sum;
     }
 };
