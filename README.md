@@ -435,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0278-first-bad-version) |
 | [0633-sum-of-square-numbers](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0633-sum-of-square-numbers) |
 | [1004-max-consecutive-ones-iii](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -545,4 +546,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/lakshyabhushan7/leetcode_solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
